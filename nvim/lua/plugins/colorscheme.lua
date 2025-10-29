@@ -36,7 +36,12 @@ return {
         types = {},
         operators = {},
       },
-      color_overrides = {},
+      color_overrides = {
+        -- Subtle Claude accent colors
+        peach = "#C15F3C",    -- Crail (Claude's signature orange)
+        maroon = "#C15F3C",   -- Crail for secondary accent
+        blue = "#C15F3C",     -- Crail for primary accent
+      },
       custom_highlights = function(colors)
         return {
           -- Force Neo-tree transparency with all possible highlight groups

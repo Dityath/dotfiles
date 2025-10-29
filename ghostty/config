@@ -1,0 +1,56 @@
+# Claude-themed Ghostty Configuration
+# =====================================
+
+# Font Configuration
+font-family = JetBrainsMono Nerd Font
+font-size = 10
+
+# Window Configuration
+window-decoration = false
+window-title-font-family = JetBrainsMono Nerd Font
+window-padding-x = 10
+window-padding-y = 10
+
+# Background and Transparency
+background-opacity = 0.4
+background-blur-radius = 0
+
+# Claude Color Palette Theme
+# Using Claude's official colors: Crail, Cloudy, Pampas, White
+
+# Background and foreground
+background = #2A2A2A
+foreground = #F4F3EE
+
+# Cursor
+cursor-color = #C15F3C
+cursor-text = #F4F3EE
+
+# Selection
+selection-background = #C15F3C
+selection-foreground = #F4F3EE
+
+# Normal colors (0-7)
+palette = 0=#2A2A2A
+palette = 1=#C15F3C
+palette = 2=#8BAA6F
+palette = 3=#D4A574
+palette = 4=#7C9CBF
+palette = 5=#B1ADA1
+palette = 6=#6BAFBF
+palette = 7=#F4F3EE
+
+# Bright colors (8-15)
+palette = 8=#555555
+palette = 9=#E17A5A
+palette = 10=#A5C48A
+palette = 11=#E6C291
+palette = 12=#9BB5D6
+palette = 13=#C8C4B9
+palette = 14=#85C5D4
+palette = 15=#FFFFFF
+
+# Additional UI elements
+scrollback-limit = 100000
+mouse-hide-while-typing = true
+copy-on-select = true
